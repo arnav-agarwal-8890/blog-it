@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require_relative "boot"
 
 require "rails/all"
@@ -27,5 +29,7 @@ module BlogIt
     config.generators do |g|
       g.test_framework :test_unit, fixture: false
     end
+
+    config.assets.pipeline = :sprockets
   end
 end
